@@ -1,0 +1,32 @@
+SPX 7050, ATM vol 21%, 3 contracts per leg, capital $250000
+Iron condor: premium $16658, delta -24.99 $/pt, gamma -0.144, vega $-1202/vol pt, theta $403/day
+Strangle: premium $34645, delta -32.39 $/pt, gamma -0.377, vega $-3615/vol pt, theta $1343/day
+Wings cost 51.9% of the strangle's premium
+Iron condor max loss: $43342 (17.3% of capital)
+
+                               spxMove  vixChange  strangle  ironCondor  savedByWings
+shock                                                                                
+Asian crisis, Oct 1997            -7.5        9.4     -19.5        -6.3          13.2
+LTCM, Aug 1998                    -9.5        9.9     -28.2       -10.2          18.0
+9/11 reopening, Sep 2001         -11.3       10.8     -42.1       -11.5          30.6
+Lehman, Sep-Oct 2008             -29.4       44.3    -192.7       -17.3         175.4
+Flash crash, May 2010             -6.4       18.9     -26.3        -5.9          20.4
+US downgrade, Aug 2011           -13.2       22.8     -61.1       -11.9          49.2
+Volmageddon, Feb 2018             -8.5       20.0     -35.3        -8.0          27.3
+COVID, Feb-Mar 2020              -28.1       65.6    -181.2       -17.2         164.0
+Yen carry unwind, Aug 2024        -4.7       20.0     -27.0        -5.2          21.8
+Tariff selloff, Apr 2025         -12.1       30.8     -62.9       -10.6          52.3
+Nov 2026 selloff                  -8.6       16.6     -32.3        -7.8          24.5
+Rally: CPI surprise, Nov 2022      6.5       -3.6     -15.9        -8.4           7.5
+Rally: tariff pause, Apr 2025     10.5      -18.7     -35.8       -17.2          18.6
+
+Down shocks: strangle average -64.4%, condor average -10.2%
+Months of condor premium lost in the worst shock: 2.6
+
+Instant shock, by how far into the 30-day trade it hits (% of capital):
+               condorCovid  condorVolmageddon  strangleVolmageddon
+daysIntoTrade                                                     
+0                    -15.2               -8.3                -40.7
+10                   -17.7               -9.8                -38.5
+20                   -21.5              -12.9                -35.7
+25                   -23.4              -15.6                -33.2

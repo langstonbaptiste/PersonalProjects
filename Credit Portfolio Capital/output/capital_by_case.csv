@@ -1,0 +1,6 @@
+case,expectedLoss,var999,es999,capital,capitalPct,vsBasel
+"same ratings, equal-size loans",8.81,60.96,71.88,52.15,5.22,1.14
+concentrated book (base),8.83,75.43,86.86,66.6,6.66,1.45
+correlation x1.5,8.84,94.21,112.9,85.38,8.54,1.86
+recession: PDs x2.5,22.06,111.46,127.68,89.4,8.94,1.95
+recession + correlation x1.5,22.04,142.7,166.14,120.66,12.07,2.63

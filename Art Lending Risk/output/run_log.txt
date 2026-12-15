@@ -1,0 +1,30 @@
+Paths: 100000, collection $10000000 in 10 works
+
+Normal market:
+     marginCallChance  defaultChance  lossChance  expectedLoss  loss99  loss999  avgPaydown  lossGivenLoss
+ltv                                                                                                       
+30                0.1           1.98        0.01         0.001     0.0      0.0         0.0           10.4
+40                2.6           2.69        0.41         0.045     0.0     15.8         0.9           10.9
+50               17.1           7.09        2.70         0.301    12.6     27.9         4.1           11.2
+60               50.1          20.78        9.84         0.992    20.5     30.5         7.6           10.1
+70               89.8          68.26       36.00         3.629    25.8     33.6         5.7           10.1
+
+Stress: art market falls 36% in year 1 (the 2009 drop in global art sales):
+     marginCallChance  defaultChance  lossChance  expectedLoss  loss99  loss999  avgPaydown  lossGivenLoss
+ltv                                                                                                       
+30               10.5           5.15        1.78         0.210     9.3     26.5         4.7           11.8
+40               53.1          17.75       10.12         1.305    25.2     36.0        17.9           12.9
+50               88.4          33.42       24.55         4.005    35.2     43.1        23.3           16.3
+60               98.4          59.97       49.33         8.619    39.3     46.4        22.0           17.5
+70               99.9          96.61       90.02        18.318    42.0     48.5        11.0           20.3
+
+At 50% LTV, what changes the risk:
+                                     marginCallChance  defaultChance  expectedLoss  loss99  loss999
+case                                                                                               
+base case                                        17.1           7.09         0.301    12.6     27.9
+one masterpiece instead of 10 works              48.1          19.25         1.949    37.3     52.8
+art market vol 25%                               37.1          14.33         1.095    28.3     43.1
+single-work vol 45%                              25.7          10.03         0.578    19.5     34.7
+art market vol 25% and one work                  55.3          23.30         2.780    44.0     59.5
+
+Highest LTV with expected loss under 0.25%: 45%

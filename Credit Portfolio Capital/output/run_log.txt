@@ -1,0 +1,27 @@
+Loans: 200, book $1.0B, largest 10 borrowers hold 32.9% of exposure
+Expected loss (formula): $8.81M
+Basel IRB capital (no maturity adjustment): $45.8M, 4.58% of the book
+
+                                expectedLoss  var999   es999  capital  capitalPct  vsBasel
+case                                                                                      
+same ratings, equal-size loans          8.81   60.96   71.88    52.15        5.22     1.14
+concentrated book (base)                8.83   75.43   86.86    66.60        6.66     1.45
+correlation x1.5                        8.84   94.21  112.90    85.38        8.54     1.86
+recession: PDs x2.5                    22.06  111.46  127.68    89.40        8.94     1.95
+recession + correlation x1.5           22.04  142.70  166.14   120.66       12.07     2.63
+
+Rating mix (tail = worst 0.1% of scenarios, 200 of them):
+     loans  pdPct  exposureShare  expectedLossShare  capitalShare
+AA      10   0.02           4.87               0.08          0.39
+A       40   0.05          10.57               0.28          1.31
+BBB     70   0.14          31.57               2.26          9.01
+BB      50   0.56          27.99               8.07         18.83
+B       25   2.93          20.60              30.76         51.54
+CCC      5  26.12           4.39              58.56         18.92
+
+Five largest borrowers:
+  B: $66.6M
+  BBB: $48.7M
+  B: $35.2M
+  BB: $27.4M
+  BB: $27.2M

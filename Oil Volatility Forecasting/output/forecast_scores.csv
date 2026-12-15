@@ -1,0 +1,5 @@
+forecast,avgForecast,avgRealized,rmse,qlike,rSquared,underForecastShare
+trailing,34.8,35.1,24.92,0.3618,0.371,49.1
+ewma,35.7,35.1,24.99,0.3337,0.349,46.2
+garch,38.6,35.1,24.4,0.3012,0.365,31.0
+gjr,38.9,35.1,24.48,0.2982,0.373,30.1

@@ -1,0 +1,44 @@
+Covariance from 2023-12-22 to 2026-12-11 (156 weeks, EWMA lambda 0.97)
+Portfolio vol: 6.39% a year
+1-week 99% VaR on $1000000: $20615
+
+     weight  standAloneVol  riskShare  componentVar  varPerPctSold  riskToCapital
+SPY    15.0          18.06      28.77       5930.59        -395.37           1.92
+EFA     5.0          17.44      10.32       2127.26        -425.45           2.06
+VNQ     5.0          14.56       7.88       1624.42        -324.88           1.58
+XLF     5.0          17.54       9.02       1858.74        -371.75           1.80
+IEF    25.0           5.80       9.04       1862.60         -74.50           0.36
+TLT    10.0          10.64       6.70       1380.45        -138.04           0.67
+LQD    20.0           5.65      10.92       2251.66        -112.58           0.55
+HYG    10.0           3.65       4.91       1011.49        -101.15           0.49
+GLD     5.0          25.51      12.46       2567.68        -513.54           2.49
+
+        weight  riskShare
+group                    
+equity    30.0       56.0
+rates     35.0       15.7
+credit    30.0       15.8
+gold       5.0       12.5
+
+Sum of stand-alone vols: 10.47%, so diversification removes 39.0% of risk
+Best single trade to cut VaR: sell GLD (VaR falls $514 per 1% of the portfolio moved to cash)
+
+Factor exposures and risk shares:
+          exposure  riskShare
+stocks        0.23      43.57
+rates         0.79      29.70
+credit        0.36      10.79
+gold          0.05      13.19
+specific       NaN       2.74
+
+Worst weeks for these weights since 2015:
+  week ending 2020-03-20: -8.97% ($-89730)
+  week ending 2020-03-13: -7.67% ($-76680)
+  week ending 2022-06-10: -3.14% ($-31425)
+  week ending 2022-09-23: -3.05% ($-30500)
+  week ending 2020-02-28: -2.9% ($-28985)
+Weeks worse than today's VaR: 16 of 623 (expected about 6.2)
+
+2022 with today's weights: -17.2%, worst point -21.8%
+2022 loss by group (points of portfolio): credit -4.7, equity -5.3, gold -0.0, rates -6.9
+2022 SPY-IEF weekly correlation: 0.24 vs -0.26 in 2015-2021

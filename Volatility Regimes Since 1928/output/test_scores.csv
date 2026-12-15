@@ -1,0 +1,6 @@
+rule,cagr,vol,sharpe,maxDrawdown,worstDay,avgExposure,bigTrades
+buyHold,11.77,17.5,0.48,-55.2,-20.4,100,0
+volTarget,10.67,13.1,0.52,-42.1,-10.2,90,358
+highVolCash,9.16,11.9,0.44,-48.1,-7.2,81,233
+trend,10.4,11.9,0.53,-24.1,-7.2,78,311
+volTrend,9.89,10.8,0.53,-19.1,-6.1,74,503

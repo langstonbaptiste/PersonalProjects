@@ -1,0 +1,6 @@
+case,marginCallChance,defaultChance,lossChance,expectedLoss,loss99,loss999,avgPaydown,lossGivenLoss
+base case,17.1,7.09,2.7,0.301,12.6,27.9,4.1,11.2
+one masterpiece instead of 10 works,48.1,19.25,10.41,1.949,37.3,52.8,13.4,18.7
+art market vol 25%,37.1,14.33,7.0,1.095,28.3,43.1,9.6,15.6
+single-work vol 45%,25.7,10.03,4.46,0.578,19.5,34.7,6.2,12.9
+art market vol 25% and one work,55.3,23.3,13.11,2.78,44.0,59.5,16.3,21.2
