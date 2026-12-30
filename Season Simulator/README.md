@@ -53,7 +53,7 @@ Every team is in `output/forecast_2026_27.csv`.
 
 1. **The percentages can be taken at face value.** Across 4,626 forecasts, what the model called likely happened about as often as it said. That matters more than any single pick.
 2. **The table at the halfway point is a weak guide.** Three in ten leaders on December 28 don't win the title, and more than a third of the teams in the bottom three get out.
-3. **The model sees past the points total.** Bayern are third in the Bundesliga table and still 67% to win it. Lazio lead Serie A by five points and are second favorites behind Inter. Man United have 14 points, nearly the same as Coventry's 16, but a 20% chance of the bottom three against 67%.
+3. **The model sees past the points total.** Bayern are fourth in the Bundesliga table and still 67% to win it. Lazio lead Serie A by five points and are second favorites behind Inter. Man United have 14 points, nearly the same as Coventry's 16, but a 20% chance of the bottom three against 67%.
 4. **The bottom is harder to call than the top.** The title forecast ranks teams almost perfectly (AUC 0.99). The bottom three is lower at 0.93, because the clubs down there are close together.
 5. **Unlikely things happen on schedule.** Sampdoria were 8th on December 28, 2010, had a 0.5% chance of the bottom three, and went down. Salernitana had a 97% chance in 2021-22 and survived.
 

@@ -15,7 +15,7 @@ Premier League, La Liga, Bundesliga, Serie A and Ligue 1.
 | [Hidden Playing Styles](Hidden%20Playing%20Styles) | Linear autoencoder, Shapley values | How many real differences are hiding in a team's match stats? |
 | [Finishing Luck](Finishing%20Luck) | Forecast comparison | Does a team that outscores its shots keep doing it? |
 | [Empty Stadiums](Empty%20Stadiums) | Natural experiment | How much of home advantage is the crowd? |
-| [Soccer Injury Insurance](Soccer%20Injury%20Insurance) | Credit capital | What would it cost to insure the 150 most valuable players? |
+| [Soccer Injury Insurance](Soccer%20Injury%20Insurance) | Credit capital | What would it cost to insure the 150 highest-valued players? |
 | [Player Value Lending](Player%20Value%20Lending) | Collateral Monte Carlo | What could a bank safely lend against a squad of players? |
 | [Power Rating Stability](Power%20Rating%20Stability) | Shrinkage, bootstrap | How much of a league table is luck? |
 | [Form Rules Since 1980](Form%20Rules%20Since%201980) | Rule backtest | Does recent form help predict the next match, or does it chase noise? |

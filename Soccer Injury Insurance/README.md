@@ -1,6 +1,6 @@
 # Soccer Injury Insurance
 
-**Question:** An insurer covers the 150 most valuable soccer players against long injuries. How much capital does it need, how much does the standard credit formula miss, and did the model get 2025-26 right?
+**Question:** An insurer covers the 150 highest-valued soccer players against long injuries. How much capital does it need, how much does the standard credit formula miss, and did the model get 2025-26 right?
 
 An injured player works like a defaulted loan. What he costs his club is the exposure, the chance of a long injury is the default probability, and the payout is the loss. So I used the model behind Basel's bank capital rules, then tested it on a season it had never seen.
 
@@ -10,7 +10,7 @@ An injured player works like a defaulted loan. What he costs his club is the exp
 
 | Input | Value | Source |
 |---|---|---|
-| Book | 150 most valuable players, July 2025, €10.2B in value | Transfermarkt |
+| Book | 150 highest-valued players, July 2025, €10.2B in value | Transfermarkt |
 | Yearly cost of a player | 20% of his value | Assumption |
 | Chance of an injury over 28 days | 28.5% to 50.1% by rating | 5,617 player-seasons, 2014-15 to 2024-25 |
 | Rating | Days missed the season before | Same |

@@ -2,7 +2,7 @@
 Soccer Injury Insurance
 Langston Baptiste
 
-Question: an insurer covers the 150 most valuable soccer players against long injuries. How much capital
+Question: an insurer covers the 150 highest-valued soccer players against long injuries. How much capital
 does it need, how much does the standard credit formula miss, and did the model get 2025-26 right?
 
 An injured player works like a defaulted loan. What he costs his club is the exposure, the chance of a
@@ -15,7 +15,7 @@ Steps
     1. Measure the chance of an injury longer than 28 days from real injury records, 2014-15 to 2024-25,
        by how many days the player missed the season before (his "rating")
     2. Measure how much bad seasons cluster, which gives the correlation
-    3. Simulate 200,000 seasons for the 150 most valuable players of July 2025
+    3. Simulate 200,000 seasons for the 150 highest-valued players of July 2025
     4. Compare with the Basel-style formula, which assumes infinitely many small exposures
     5. Compare the forecast with what happened to those 150 players in 2025-26
 
@@ -152,7 +152,7 @@ def plotLosses(losses, formulaK, actual):
     ax.axvline(np.quantile(losses, CONFIDENCE) / 1e6, color=ACCENT, linewidth=1.8, label="99.9% season (simulated) \u20ac" + str(round(np.quantile(losses, CONFIDENCE) / 1e6)) + "M")
     ax.set_yscale("log")
     ax.set_xlim(0, losses.max() / 1e6 * 1.45)
-    ax.set_xlabel("Payouts in one season on the 150 most valuable players (millions of euros)")
+    ax.set_xlabel("Payouts in one season on the 150 highest-valued players (millions of euros)")
     ax.set_ylabel("Simulated seasons (log scale)")
     ax.set_title("What a season of injuries costs the insurer")
     ax.legend(loc="upper right")
