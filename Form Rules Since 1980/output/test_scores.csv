@@ -1,0 +1,6 @@
+rule,logLoss,gainVsHomeOnly,rps,pickedRight,homeWinForecast,homeWinActual
+homeOnly,1.0791,0.0,0.2292,45.6,49.6,45.6
+lastFive,1.0546,2.27,0.2209,46.3,49.9,45.6
+table,1.0321,4.36,0.2135,48.6,49.9,45.6
+elo,1.0079,6.6,0.2056,50.9,49.8,45.6
+eloForm,1.0073,6.65,0.2054,50.9,49.8,45.6

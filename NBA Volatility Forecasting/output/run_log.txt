@@ -1,0 +1,19 @@
+Team-games: 61102 (2001-10-30 to 2026-12-29)
+Test forecasts: 34108
+
+               avgForecast  avgRealized  rmse   qlike  rSquared  underForecastShare
+forecast                                                                           
+leagueAverage        12.85        12.99  3.20  0.1270     0.055                43.6
+trailing             12.60        12.99  4.38  0.2919     0.011                50.1
+ewma                 12.84        12.99  3.57  0.1591     0.027                45.7
+garch                12.48        12.99  3.17  0.1285     0.063                48.5
+gjr                  12.48        12.99  3.17  0.1285     0.063                48.5
+Spread of realized 10-game vol: 24.7% of the season average, luck alone would give about 22.4%
+
+GARCH fit for 2027: alpha 0.0054, beta 0.9938, persistence 0.9992, half-life 815 games
+GJR fit for 2027: alpha 0.0054, gamma -0.0002, beta 0.9938
+Likelihood ratio for adding gamma: 0.06 (needs 3.84 at the 5% level)
+Next-10-game variance relative to the league that season: after the worst 5% of games 1.014, after the best 5% 1.013, after all games 1.0
+Next game vs forecast after a worst-5% night: -0.07 points, after a best-5% night: +0.65
+
+Latest GARCH forecast, calmest: DET 13.2, HOU 13.5, CLE 13.5; wildest: BKN 15.0, CHA 15.0, MIA 15.1; ATL 14.6

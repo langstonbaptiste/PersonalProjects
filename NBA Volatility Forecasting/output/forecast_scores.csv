@@ -1,0 +1,6 @@
+forecast,avgForecast,avgRealized,rmse,qlike,rSquared,underForecastShare
+leagueAverage,12.85,12.99,3.2,0.127,0.055,43.6
+trailing,12.6,12.99,4.38,0.2919,0.011,50.1
+ewma,12.84,12.99,3.57,0.1591,0.027,45.7
+garch,12.48,12.99,3.17,0.1285,0.063,48.5
+gjr,12.48,12.99,3.17,0.1285,0.063,48.5

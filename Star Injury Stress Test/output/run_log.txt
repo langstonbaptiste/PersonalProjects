@@ -1,0 +1,50 @@
+Team-seasons: 718 (2002-03 to 2025-26), average star share 21.5%
+Game-to-game sd of adjusted margin since 2021-22: 13.6 points
+Team-seasons with a usable absence: 363, average drop 3.19 points a night
+
+           teamSeasons  starShare  starScore  marginWithStar  absences  with  without  drop
+roster                                                                                     
+deep               240       17.9       14.3           -1.09       123 -2.51    -4.09  1.58
+middle             239       21.0       17.1            0.82       128  0.21    -3.52  3.73
+top-heavy          239       25.5       20.7            1.81       112  0.73    -3.65  4.38
+
+Each extra 1% of star share costs 0.419 points a night when he is out (standard error 0.063)
+Correlation of star share with the team's margin when he plays: 0.29
+
+                 star team  season  starShare  missed  marginWith  marginWithout  drop  winsWith  winsWithout  winsLost
+          Joel Embiid  PHI    2024       30.6      43         8.4           -2.8  11.2      79.5         37.2      13.5
+        Anthony Davis   NO    2019       26.3      26         0.5           -4.8   5.3      44.6         30.8       4.0
+         LeBron James  LAL    2022       27.4      26        -2.5           -4.3   1.8      44.6         30.8       1.3
+Giannis Antetokounmpo  MIL    2026       27.5      46        -2.6           -8.8   6.2      47.2         32.6       7.7
+         Kevin Durant  BKN    2022       26.2      27         4.4           -6.4  10.8      65.5         29.6       8.3
+        Anthony Davis  LAL    2023       24.8      26         1.9           -2.7   4.6      55.4         46.2       3.5
+        Stephen Curry   GS    2023       23.8      26         3.3           -1.7   5.0      53.6         53.8       3.8
+         LeBron James  LAL    2019       26.2      27        -0.2           -3.8   3.6      50.9         33.3       2.8
+   Karl-Anthony Towns  MIN    2020       25.2      29        -3.2           -5.1   1.9      28.6         31.0       1.5
+          Dwyane Wade  MIA    2007       30.8      31        -1.3           -1.7   0.4      51.0         54.8       0.3
+        Stephen Curry   GS    2018       22.3      31        10.2           -1.6  11.8      80.4         54.8      10.0
+      Zion Williamson   NO    2023       22.7      53         4.0            0.4   3.7      58.6         47.2       5.6
+     Donovan Mitchell  CLE    2024       22.1      27         4.6           -3.3   7.9      65.5         44.4       6.2
+Average drop across the 13: 5.7 points, wins lost 5.3
+
+Wins lost (team at +3 a night):
+     10   20   41    60    82
+16  0.3  0.5  1.1   1.6   2.2
+20  0.8  1.5  3.1   4.6   6.3
+24  1.3  2.5  5.2   7.5  10.3
+28  1.7  3.5  7.2  10.5  14.3
+32  2.2  4.4  9.1  13.3  18.2
+
+2026-27 so far, most exposed teams:
+team                    star  starShare  marginWith  modelDrop  winsLostIn41
+  SA       Victor Wembanyama       28.3         9.2        6.1           6.6
+ LAL             Luka Doncic       27.4         4.0        5.7           6.8
+ DAL            Cooper Flagg       26.0         3.6        5.1           6.2
+  GS           Stephen Curry       24.8         7.0        4.6           5.2
+ OKC Shai Gilgeous-Alexander       24.7         2.0        4.6           5.5
+Least exposed:
+team            star  starShare  marginWith  modelDrop  winsLostIn41
+ CHA  Moussa Diabate       15.5        -3.7        0.7           0.8
+ MIN Jaden McDaniels       15.2         5.6        0.6           0.7
+ CHI   Norman Powell       14.2        -2.3        0.2           0.2
+Hawks rank 24 of 30: Jalen Johnson, share 17.1%, wins lost in 41 games 1.7

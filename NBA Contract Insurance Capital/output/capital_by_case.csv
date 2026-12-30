@@ -1,0 +1,6 @@
+case,expectedLoss,var999,es999,capital,capitalPct,vsFormula
+equal salaries within each rating,137.0,251.7,264.2,114.7,2.59,3.35
+real salaries (base),137.0,265.5,280.2,128.5,2.9,3.75
+no correlation,137.0,260.3,273.6,123.3,2.78,3.6
+correlation of 3%,136.9,320.3,341.3,183.4,4.14,5.36
+injury rate x1.36 (worst season on record),185.8,330.1,345.4,144.3,3.26,4.21

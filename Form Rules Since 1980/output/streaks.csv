@@ -1,0 +1,5 @@
+streak,times,pointsDuring,nextFive,eloExpected,gap,standardError
+lost 3+ in a row,2685,0.0,1.16,1.07,0.097,0.01
+lost 5+ in a row,424,0.0,1.03,0.89,0.134,0.026
+won 3+ in a row,2631,3.0,1.68,1.82,-0.138,0.01
+won 5+ in a row,579,3.0,1.91,2.1,-0.191,0.021

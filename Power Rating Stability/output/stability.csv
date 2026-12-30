@@ -1,0 +1,6 @@
+method,avgRankChange,sameTopTeam,sameTop4,sameBottom3
+points,2.35,63,32,27
+goalDiff,2.49,48,17,43
+leastSquares,2.38,52,19,47
+ridge,2.37,51,20,48
+ridgeShots,1.97,66,30,40

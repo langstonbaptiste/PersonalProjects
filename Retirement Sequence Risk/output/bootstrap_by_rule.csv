@@ -1,4 +1,0 @@
-rule,successRate,medianEndReal,worst10EndReal,avgRealSpend,worstYearSpend
-fixed real 4%,90.5,4.02,0.06,117909,0
-guardrails 3-5%,100.0,3.87,1.49,137534,46490
-4% of balance,100.0,3.62,1.63,145175,43720

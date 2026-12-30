@@ -1,0 +1,9 @@
+league,team,season,eloBefore,expected,slump,nextTen,nextExpected,gap
+Ligue 1,Monaco,2018-19,1806.16,20.84,3,8,14.41,-17.84
+Premier League,Liverpool,2002-03,1826.05,19.77,4,18,18.41,-15.77
+Premier League,Man City,2024-25,1983.18,23.29,8,19,19.67,-15.29
+Bundesliga,Dortmund,2014-15,1783.15,18.36,5,17,15.64,-13.36
+Bundesliga,Bayern Munich,2001-02,1783.11,20.32,7,24,20.54,-13.32
+Serie A,Milan,2006-07,1844.72,23.27,10,22,22.19,-13.27
+Premier League,Liverpool,2020-21,1912.31,21.26,8,20,19.83,-13.26
+Ligue 1,Nantes,2001-02,1703.82,16.25,3,16,15.2,-13.25

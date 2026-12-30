@@ -1,0 +1,37 @@
+Player-seasons: 4074 (2003-04 to 2025-26), 11.9% missed more than half the season
+Average payout when that happens: 18.8% of salary
+Season-to-season spread in the rate: 2.61 points, luck alone gives 2.39. Implied correlation 0.3%
+  2003-04 to 2012-13: 10.7%
+  2013-14 to 2025-26: 12.7%
+  last five seasons: 14.3%
+Worst season: 2026 at 1.36x its expected rate
+
+Book: 150 contracts, $4.43B, from $62.6M to $12.4M. Top 10 hold 13.2%
+No games in 2025-26: Tyrese Haliburton, Kyrie Irving, Damian Lillard, Fred VanVleet
+Expected payout $137.1M, 3.1% of salary
+Formula capital: $34.2M
+
+                                            expectedLoss  var999  es999  capital  capitalPct  vsFormula
+case                                                                                                   
+equal salaries within each rating                  137.0   251.7  264.2    114.7        2.59       3.35
+real salaries (base)                               137.0   265.5  280.2    128.5        2.90       3.75
+no correlation                                     137.0   260.3  273.6    123.3        2.78       3.60
+correlation of 3%                                  136.9   320.3  341.3    183.4        4.14       5.36
+injury rate x1.36 (worst season on record)         185.8   330.1  345.4    144.3        3.26       4.21
+
+                 historyCount  pdPct  contracts  salaryShare  expectedShare  tailShare  fairPremiumPct
+A (played 85%+)          2493    8.6         44         29.9           15.5       16.1             1.6
+B (70 to 85%)             902   13.4         44         25.8           20.9       20.7             2.5
+C (50 to 70%)             450   19.1         31         19.1           22.1       21.1             3.6
+D (under 50%)             229   27.1         31         25.3           41.5       42.1             5.1
+
+Most expensive contracts to insure:
+               player team   salary  lastShare        rating  expectedPayout
+         Jayson Tatum  BOS 58456566       0.20 D (under 50%)      2967925.88
+Giannis Antetokounmpo  MIA 58456566       0.44 D (under 50%)      2967925.88
+        Anthony Davis  WAS 58456566       0.24 D (under 50%)      2967925.88
+          Joel Embiid  PHI 58100000       0.46 D (under 50%)      2949822.50
+         Jimmy Butler  GSW 56832773       0.46 D (under 50%)      2885483.52
+          Paul George  BOS 54126380       0.45 D (under 50%)      2748075.97
+           Trae Young  WAS 49488300       0.18 D (under 50%)      2512593.82
+          Zach LaVine  SAC 48967380       0.48 D (under 50%)      2486145.95

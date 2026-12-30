@@ -1,0 +1,54 @@
+Training, 1980-81 to 1999-00: 34622 matches
+          logLoss  gainVsHomeOnly     rps  pickedRight  homeWinForecast  homeWinActual
+rule                                                                                  
+homeOnly   1.0368            0.00  0.2093         49.6             49.6           49.6
+lastFive   1.0230            1.33  0.2049         49.8             49.6           49.6
+table      1.0098            2.60  0.2008         50.2             49.6           49.6
+elo        0.9948            4.05  0.1961         51.1             49.6           49.6
+eloForm    0.9944            4.09  0.1960         51.1             49.6           49.6
+Picked on training log loss: eloForm
+Form weight in eloForm: 1 extra point a match over the last 5 is worth -17.1 Elo points
+
+Test, 2000-01 to 2026-27 (run once): 47463 matches, through 2026-12-27
+          logLoss  gainVsHomeOnly     rps  pickedRight  homeWinForecast  homeWinActual
+rule                                                                                  
+homeOnly   1.0791            0.00  0.2292         45.6             49.6           45.6
+lastFive   1.0546            2.27  0.2209         46.3             49.9           45.6
+table      1.0321            4.36  0.2135         48.6             49.9           45.6
+elo        1.0079            6.60  0.2056         50.9             49.8           45.6
+eloForm    1.0073            6.65  0.2054         50.9             49.8           45.6
+Log loss gain from adding form to Elo: 0.0006, standard error 0.00013
+
+Gain over home advantage alone, by league (%):
+                matches  homeWins  lastFive  table   elo  eloForm
+league                                                           
+Bundesliga         8082      45.8      2.04   3.67  5.48     5.50
+La Liga           10052      47.0      2.15   4.34  6.69     6.79
+Ligue 1            9535      45.3      1.31   2.76  4.38     4.44
+Premier League    10050      45.6      2.77   5.27  8.13     8.21
+Serie A            9744      44.4      3.02   5.57  8.02     8.05
+  home wins 1980s: 51.6%
+  home wins 1990s: 47.7%
+  home wins 2000s: 47.2%
+  home wins 2010s: 45.8%
+  home wins 2020s: 43.0%
+
+All matches, points minus Elo expectation: -0.021 a match
+What happens after a streak (points per match):
+                  times  pointsDuring  nextFive  eloExpected    gap  standardError
+streak                                                                            
+lost 3+ in a row   2685           0.0      1.16         1.07  0.097          0.010
+lost 5+ in a row    424           0.0      1.03         0.89  0.134          0.026
+won 3+ in a row    2631           3.0      1.68         1.82 -0.138          0.010
+won 5+ in a row     579           3.0      1.91         2.10 -0.191          0.021
+
+Worst 10-match slumps by strong teams, and the next 10:
+        league          team  season  eloBefore  expected  slump  nextTen  nextExpected   gap
+       Ligue 1        Monaco 2018-19     1806.2      20.8      3        8          14.4 -17.8
+Premier League     Liverpool 2002-03     1826.1      19.8      4       18          18.4 -15.8
+Premier League      Man City 2024-25     1983.2      23.3      8       19          19.7 -15.3
+    Bundesliga      Dortmund 2014-15     1783.2      18.4      5       17          15.6 -13.4
+    Bundesliga Bayern Munich 2001-02     1783.1      20.3      7       24          20.5 -13.3
+       Serie A         Milan 2006-07     1844.7      23.3     10       22          22.2 -13.3
+Premier League     Liverpool 2020-21     1912.3      21.3      8       20          19.8 -13.3
+       Ligue 1        Nantes 2001-02     1703.8      16.3      3       16          15.2 -13.3

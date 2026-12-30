@@ -1,0 +1,45 @@
+Finished careers: 1732 players who started 1991-92 or later and were gone by 2020-21
+Seasons: median 3, average 5.2, 53% lasted 3 or fewer
+Career salary in 2026 dollars: median $4.1M, top 10% hold 60% of it
+
+Years of data: 1872-2025 (154)
+Average real return: stocks 8.64%, bonds 2.78%
+
+Historical 50-year windows (105 start years):
+                 successRate  medianEndReal  worst10EndReal  avgRealSpend  worstYearSpend
+rule                                                                                     
+fixed real 4%           63.8           4.61            0.00        358709               0
+guardrails 3-5%        100.0          11.61            7.01        425129          172187
+4% of balance          100.0          10.96            6.95        436394          154595
+
+Block bootstrap, 10000 post-career lives:
+                 successRate  medianEndReal  worst10EndReal  avgRealSpend  worstYearSpend
+rule                                                                                     
+fixed real 4%           73.5          20.05            0.00        365833               0
+guardrails 3-5%        100.0          15.67            4.37        549768          112972
+4% of balance          100.0          13.92            4.87        554090          112228
+
+Fixed 4% failed in start years: 1898, 1899, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1909, 1910, 1911, 1912, 1913, 1916, 1929, 1930, 1936, 1937, 1939, 1940, 1956, 1957, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973
+Correlation with ending wealth: first-decade real return 0.82, 50-year average nominal return 0.07
+
+Start 1972: actual order ends with $0.0M real (ran out), reversed order ends with $40.24M
+1972 window average yearly return 10.43% vs 8.71% median window
+Fixed 4% with 0.0% fees: historical success 83.8%
+Fixed 4% with 0.25% fees: historical success 76.2%
+Fixed 4% with 0.75% fees: historical success 63.8%
+Fixed 4% with 1.25% fees: historical success 47.6%
+
+Highest fixed spending rate that lasted 30 years in 95% of windows: 3.8%
+Highest fixed spending rate that lasted 30 years in 100% of windows: 3.4%
+Highest fixed spending rate that lasted 50 years in 95% of windows: 3.2%
+Highest fixed spending rate that lasted 50 years in 100% of windows: 3.0%
+
+What each career can spend for 50 years (saves half of take-home pay):
+                 seasons  careerSalary  savedAtExit  safeYearlySpending
+careerRank                                                             
+25th percentile      1.3        722232       180558                5778
+50th percentile      3.3       4100791      1025198               32806
+75th percentile      8.8      28624983      7156246              229000
+90th percentile     11.9      90887624     22721906              727101
+99th percentile     16.6     282429828     70607457             2259439
+Career salary needed to spend $100K a year for 50 years: $12.5M, reached by 34% of players

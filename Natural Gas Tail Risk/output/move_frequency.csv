@@ -1,9 +1,0 @@
-side,move,days,actualEveryYears,evtEveryYears,normalEveryYears
-drop,-10%,154,0.2,0.2,0.0797
-drop,-20%,34,0.9,0.9,16.2
-drop,-30%,11,2.7,2.5,315000.0
-drop,-50%,3,10.0,10.5,3.12e+24
-spike,+10%,194,0.2,0.2,0.0584
-spike,+20%,53,0.6,0.6,1.81
-spike,+30%,32,0.9,1.1,192.0
-spike,+50%,13,2.3,2.5,33400000.0

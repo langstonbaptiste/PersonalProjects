@@ -1,5 +1,0 @@
-model,breaches,expected,breachRate,kupiecP,christoffersenP,breachAfterBreach,redZoneDays,esRatio
-historical,107,68,1.58,0.0,0.0,11.2,4.4,1.06
-normal,127,68,1.88,0.0,0.0,11.0,8.6,1.19
-ewma,124,68,1.84,0.0,0.1105,4.0,2.8,1.12
-filtered,86,68,1.27,0.0306,0.1273,3.5,0.0,1.03

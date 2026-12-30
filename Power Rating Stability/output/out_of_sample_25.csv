@@ -1,0 +1,6 @@
+method,rmse,correlation,realizedToPredicted,pickedWinner
+points,1.7748,0.365,0.55,66.5
+goalDiff,1.7703,0.387,0.55,67.2
+leastSquares,1.7575,0.385,0.57,67.2
+ridge,1.6759,0.39,1.09,67.8
+ridgeShots,1.6765,0.388,1.03,67.8

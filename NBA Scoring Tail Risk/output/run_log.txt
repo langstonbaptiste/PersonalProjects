@@ -1,0 +1,49 @@
+Games: 50746 by 187 scorers (2001-10-30 to 2026-12-29), 1998 a season
+Spread 7.98 points, excess kurtosis 0.57, skew 0.24
+
+Tail shape xi: cold nights -0.129, explosions -0.015
+
+side level  normalVar  actualVar  evtVar  actualEs  evtEs
+cold   99%       18.6       17.8    17.9      20.4   20.5
+cold 99.9%       24.7       23.8    23.8      25.9   25.7
+ hot   99%       18.6       20.3    20.5      24.7   24.9
+ hot 99.9%       24.7       30.6    30.6      35.2   34.8
+
+side move  games  actualOnceEvery  evtOnceEvery  normalOnceEvery
+cold  -10   5088             10.0           NaN             9.51
+cold  -15   1328             38.0  3.890000e+01            33.20
+cold  -20    230            221.0  2.100000e+02           163.00
+cold  -30      1          50746.0  3.650000e+04         11700.00
+cold  -40      0              NaN  2.470000e+14       3680000.00
+ hot  +10   5145             10.0           NaN             9.51
+ hot  +15   1781             28.0  2.890000e+01            33.20
+ hot  +20    561             90.0  8.840000e+01           163.00
+ hot  +30     56            906.0  8.760000e+02         11700.00
+ hot  +40      5          10149.0  9.430000e+03       3680000.00
+
+Big games: actual count vs what each model expects from the same player-games
+        actualGames  evtGames  evtScaledGames  normalGames
+points                                                    
+40+            1997    1898.6          1874.1  1600.000000
+50+             275     189.9           325.4    71.000000
+60+              40      18.7            59.0     1.000000
+70+               7       1.7            10.0     0.004700
+80+               2       0.1             1.7     0.000006
+Tail shape of points as a multiple of average: -0.011
+
+Biggest explosions:
+  2026-03-10 Bam Adebayo 83 points (average 19.2, 42 minutes), EVT once every 3880000.0 games, normal 1440000000000000.0
+  2017-03-24 Devin Booker 70 points (average 21.5, 45 minutes), EVT once every 76100.0 games, normal 1600000000.0
+  2006-01-22 Kobe Bryant 81 points (average 34.7, 42 minutes), EVT once every 44300.0 games, normal 303000000.0
+  2023-01-02 Donovan Mitchell 71 points (average 27.6, 50 minutes), EVT once every 21500.0 games, normal 36000000.0
+  2024-01-22 Karl-Anthony Towns 62 points (average 21.1, 38 minutes), EVT once every 11700.0 games, normal 6650000.0
+  2024-01-26 Luka Doncic 73 points (average 33.3, 45 minutes), EVT once every 8800.0 games, normal 3050000.0
+  2023-02-26 Damian Lillard 71 points (average 31.5, 39 minutes), EVT once every 8380.0 games, normal 2680000.0
+  2016-12-05 Klay Thompson 60 points (average 21.8, 29 minutes), EVT once every 6050.0 games, normal 1140000.0
+
+Share of games that are 1%-type explosions: Oct-Dec 0.89%, Jan-Feb 1.1%, Mar-Apr 1.04%
+2002-2015: spread 7.83, 20+ above average in 0.94% of games, 50+ points 86 times in 22369 games, xi -0.047
+2016-2027: spread 8.11, 20+ above average in 1.23% of games, 50+ points 189 times in 28377 games, xi 0.006
+Minutes: average 35.7, on the coldest 1% of nights 21.3, on the hottest 1% 40.6
+After removing minutes: spread 7.01, xi cold -0.138, hot 0.011
+Explosion xi, 90% bootstrap range: -0.054 to 0.02
