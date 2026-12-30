@@ -1,0 +1,97 @@
+league,team,matches,points,factor1,factor2,factor3
+Bundesliga,Augsburg,14,1.5,1.73,-0.39,-1.3
+Bundesliga,Bayern Munich,14,2.07,6.26,-2.24,0.89
+Bundesliga,Dortmund,14,2.14,0.72,0.52,0.77
+Bundesliga,Ein Frankfurt,14,1.43,0.4,0.55,-0.22
+Bundesliga,Elversberg,14,1.43,-0.36,0.6,-1.39
+Bundesliga,FC Koln,14,1.21,-1.12,-0.4,-0.35
+Bundesliga,Freiburg,14,2.14,2.66,0.58,0.61
+Bundesliga,Hamburg,14,1.21,-2.33,2.03,0.43
+Bundesliga,Hoffenheim,14,1.36,0.57,0.12,0.72
+Bundesliga,Leverkusen,14,2.21,4.96,1.11,0.16
+Bundesliga,M'gladbach,14,0.43,-3.89,1.39,0.29
+Bundesliga,Mainz,14,1.21,-0.68,0.28,2.41
+Bundesliga,Paderborn,14,0.93,-1.97,-1.78,0.01
+Bundesliga,RB Leipzig,14,1.79,3.02,-0.62,-1.57
+Bundesliga,Schalke 04,14,0.93,-3.32,-0.74,0.25
+Bundesliga,Stuttgart,14,1.21,-0.09,-0.56,-1.87
+Bundesliga,Union Berlin,14,0.5,-5.37,1.16,0.08
+Bundesliga,Werder Bremen,14,1.36,-1.17,-1.62,0.08
+La Liga,Alaves,17,1.41,0.27,1.54,0.55
+La Liga,Ath Bilbao,17,1.59,2.08,-0.42,1.39
+La Liga,Ath Madrid,18,2.11,3.09,-0.9,1.34
+La Liga,Barcelona,18,2.83,7.86,-1.77,-0.56
+La Liga,Betis,17,1.82,0.85,-2.54,-1.5
+La Liga,Celta,17,0.82,-1.59,-0.31,0.53
+La Liga,Elche,17,0.71,-1.07,0.11,0.92
+La Liga,Espanol,17,1.24,-1.21,2.44,0.31
+La Liga,Getafe,17,0.94,-3.14,2.96,1.15
+La Liga,La Coruna,17,1.12,-1.51,-0.65,-0.56
+La Liga,Levante,17,0.76,-1.53,-1.2,-0.5
+La Liga,Malaga,17,0.29,-3.5,-1.44,-0.71
+La Liga,Osasuna,17,1.12,-2.93,-0.01,1.92
+La Liga,Real Madrid,18,2.39,5.57,0.22,-2.13
+La Liga,Santander,17,1.24,-2.87,-0.55,-2.97
+La Liga,Sevilla,17,1.71,0.57,1.87,1.82
+La Liga,Sociedad,18,1.39,-0.17,-1.23,-0.8
+La Liga,Valencia,17,1.0,-2.76,0.89,0.54
+La Liga,Vallecano,17,1.24,-0.69,0.01,-0.72
+La Liga,Villarreal,17,1.59,2.67,0.97,-0.01
+Ligue 1,Angers,14,0.79,-3.53,-1.33,-1.02
+Ligue 1,Auxerre,14,0.93,-3.66,0.44,1.07
+Ligue 1,Brest,14,1.5,0.88,0.71,-0.16
+Ligue 1,Le Havre,14,0.57,-1.82,1.42,-1.02
+Ligue 1,Le Mans,14,1.07,-2.33,1.59,0.69
+Ligue 1,Lens,14,1.43,1.73,0.04,0.63
+Ligue 1,Lille,14,1.57,-0.42,0.72,-0.74
+Ligue 1,Lorient,14,1.57,-0.53,-0.46,-1.3
+Ligue 1,Lyon,14,1.64,0.29,-0.85,0.27
+Ligue 1,Marseille,14,1.93,-0.24,-0.83,-2.06
+Ligue 1,Monaco,14,1.64,-0.33,-0.33,0.34
+Ligue 1,Nice,14,1.43,-0.07,-1.91,1.22
+Ligue 1,Paris FC,14,1.71,2.13,0.87,2.61
+Ligue 1,Paris SG,14,2.5,5.84,-2.66,-0.21
+Ligue 1,Rennes,14,1.64,1.77,0.58,-1.07
+Ligue 1,Strasbourg,14,0.93,0.04,-0.32,-0.17
+Ligue 1,Toulouse,14,1.29,-0.75,1.1,0.86
+Ligue 1,Troyes,14,1.0,0.99,1.21,0.05
+Premier League,Arsenal,17,2.24,2.83,1.16,-1.29
+Premier League,Aston Villa,17,1.65,0.46,1.64,-1.28
+Premier League,Bournemouth,17,1.35,1.52,0.49,1.79
+Premier League,Brentford,17,1.53,-0.75,-0.73,-0.33
+Premier League,Brighton,17,1.94,3.1,-0.12,2.41
+Premier League,Chelsea,17,1.53,1.95,2.22,-3.13
+Premier League,Coventry,17,0.94,-2.74,-2.56,-1.19
+Premier League,Crystal Palace,17,0.76,-4.99,-1.71,-1.95
+Premier League,Everton,17,1.06,-0.49,-1.24,-0.89
+Premier League,Fulham,17,0.76,-1.24,-1.26,0.91
+Premier League,Hull,17,1.47,-2.78,-1.24,0.95
+Premier League,Ipswich,17,0.76,-3.19,-0.72,-0.84
+Premier League,Leeds,17,1.59,0.65,-0.4,1.12
+Premier League,Liverpool,17,1.76,2.28,0.97,1.35
+Premier League,Man City,17,2.0,2.84,-0.15,-0.61
+Premier League,Man United,17,0.82,1.19,0.14,-0.66
+Premier League,Newcastle,17,1.47,-0.75,1.26,0.76
+Premier League,Nott'm Forest,17,1.06,-0.0,-0.23,2.34
+Premier League,Sunderland,17,1.0,-2.06,1.26,-0.43
+Premier League,Tottenham,17,1.35,2.16,1.22,0.97
+Serie A,Atalanta,16,1.44,-1.3,-1.81,-1.37
+Serie A,Bologna,16,1.56,0.75,2.97,0.49
+Serie A,Cagliari,16,1.06,-3.7,-1.08,0.75
+Serie A,Como,16,2.06,3.92,-1.34,0.19
+Serie A,Fiorentina,16,0.75,0.28,2.3,-0.25
+Serie A,Frosinone,16,1.69,0.97,1.24,-1.14
+Serie A,Genoa,16,1.06,-2.16,0.2,-0.24
+Serie A,Inter,16,2.31,4.48,-1.62,-0.41
+Serie A,Juventus,16,1.69,3.6,-0.14,1.38
+Serie A,Lazio,16,2.62,2.39,2.21,-1.66
+Serie A,Lecce,16,0.81,-2.02,-0.17,2.33
+Serie A,Milan,16,2.19,1.47,0.01,0.56
+Serie A,Monza,16,1.19,-0.87,-0.42,0.48
+Serie A,Napoli,16,1.31,2.15,-2.01,0.11
+Serie A,Parma,16,0.69,-5.12,0.2,-1.48
+Serie A,Roma,16,2.06,3.63,0.67,1.64
+Serie A,Sassuolo,16,0.94,-2.09,0.91,-2.69
+Serie A,Torino,16,1.19,-1.98,-0.82,0.18
+Serie A,Udinese,16,0.75,-2.1,-1.15,0.3
+Serie A,Venezia,16,0.69,-2.31,-0.14,0.83

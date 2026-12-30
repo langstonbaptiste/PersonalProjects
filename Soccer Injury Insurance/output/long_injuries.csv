@@ -1,0 +1,26 @@
+injury,count,medianDays
+Hamstring injury,699,47.0
+Muscle injury,434,41.0
+Knee injury,396,57.0
+Ankle injury,307,53.0
+unknown injury,201,40.0
+Calf injury,181,44.0
+Cruciate ligament tear,176,228.0
+Shoulder injury,107,71.0
+Foot injury,106,49.0
+Groin injury,98,47.5
+Knee surgery,95,114.0
+Thigh problems,93,41.0
+muscular problems,91,41.0
+Knock,91,38.0
+Knee problems,88,41.5
+Torn muscle fiber,88,40.0
+Adductor injury,80,52.5
+Hamstring muscle injury,64,41.0
+Hamstring strain,63,43.0
+Metatarsal fracture,62,82.0
+Torn muscle bundle,59,50.0
+Ankle sprain,59,40.0
+Meniscus injury,54,55.5
+Hip injury,50,45.0
+Ankle surgery,42,85.5

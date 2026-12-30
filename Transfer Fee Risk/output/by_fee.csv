@@ -1,0 +1,6 @@
+feeGroup,signings,medianReturn,moneyReturn,stillWorthFee,lostHalf
+5 to 10M,1281,-20.0,27.0,43.0,33.0
+10 to 20M,936,-20.0,5.0,40.0,30.0
+20 to 40M,474,-28.0,-13.0,31.0,33.0
+40 to 70M,122,-30.0,-15.0,32.0,27.0
+over 70M,39,-40.0,-35.0,13.0,38.0

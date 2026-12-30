@@ -1,0 +1,4 @@
+event,brier,tableOnlyBrier,stayedThere,auc
+Title,0.0169,0.0261,69.6,0.991
+Top four,0.0469,0.0734,79.4,0.978
+Bottom three,0.0715,0.0869,64.1,0.93

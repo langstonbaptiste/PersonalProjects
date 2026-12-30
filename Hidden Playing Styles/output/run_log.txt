@@ -1,0 +1,69 @@
+Half seasons: 3944 (1920 to fit, 2024 held out), 14 stats each
+
+         explainedTrain  explainedHeldOut  thisFactor  shuffledLimit
+factors                                                             
+1                  37.5              42.0        37.5            8.3
+2                  49.9              54.3        12.4            8.1
+3                  58.6              63.2         8.7            7.9
+4                  66.2              70.5         7.6            7.7
+5                  72.7              75.3         6.5            7.6
+6                  79.0              80.2         6.3            7.4
+7                  84.0              84.8         4.9            7.3
+8                  87.7              88.3         3.7            7.2
+Factors that beat shuffled data: 3
+Largest gap between the closed-form and gradient-trained reconstruction weights: 0.0
+
+                          factor1  factor2  factor3
+Goals                        0.33    -0.08    -0.17
+Shots                        0.37    -0.01    -0.06
+Shots on target              0.37    -0.06    -0.11
+Corners                      0.30    -0.03     0.03
+Fouls                       -0.16     0.42     0.48
+Yellow cards                -0.15     0.49     0.29
+Red cards                   -0.09     0.24    -0.09
+Opponent goals              -0.29     0.00    -0.17
+Opponent shots              -0.35    -0.12    -0.30
+Opponent shots on target    -0.35    -0.08    -0.31
+Opponent corners            -0.31    -0.10    -0.23
+Opponent fouls               0.06     0.48    -0.41
+Opponent yellow cards        0.17     0.42    -0.42
+Opponent red cards           0.10     0.27    -0.15
+Match when refit on random halves (1 = identical), median and worst 5%: factor1 0.999 / 0.998, factor2 0.996 / 0.988, factor3 0.98 / 0.91
+Overlap between factors fit on 2006-2015 and on 2016-2026 (1 = same): 0.997, 0.985, 0.967
+Shapley check on 8 stats, largest gap between formula and brute force: 1.1e-15
+
+Share of each factor that comes from each stat, by Shapley value (%):
+                          factor1  factor2  factor3
+Goals                        10.4      3.3      5.8
+Shots                        11.1      0.6      2.0
+Shots on target              10.3      2.0      3.2
+Corners                       9.1      1.3      1.0
+Fouls                         4.1     13.5     13.2
+Yellow cards                  4.6     18.8      9.5
+Red cards                     2.2      7.8      2.6
+Opponent goals                9.0      0.1      5.7
+Opponent shots               11.0      4.7     10.3
+Opponent shots on target      9.7      2.9      9.2
+Opponent corners              9.4      3.8      7.3
+Opponent fouls                1.6     15.9     11.7
+Opponent yellow cards         5.2     16.6     14.2
+Opponent red cards            2.4      8.7      4.3
+
+First half to second half of the same season, correlation: points 0.66, factor1 0.83, factor2 0.41, factor3 0.51
+Correlation with points in the same half: factor1 0.82, factor2 -0.12, factor3 0.03
+
+Forecasting second-half points per match, 954 held-out team seasons:
+                   numbers  rmseTrain  rmseTest  correlation
+input                                                       
+table only               1     0.3716    0.3538        0.699
+goal difference          1     0.3582    0.3416        0.722
+14 raw stats            14     0.3344    0.3208        0.760
+factors                  3     0.3443    0.3282        0.750
+factors and table        4     0.3398    0.3213        0.761
+Squared error saved by factors over table only: 0.0175, standard error 0.0038
+Squared error saved by factors over 14 raw stats: -0.0048, standard error 0.0016
+
+2026-27 so far, highest and lowest on each factor:
+  factor1: high Barcelona, Bayern Munich, Paris SG, Real Madrid; low Union Berlin, Parma, Crystal Palace, M'gladbach
+  factor2: high Bologna, Getafe, Espanol, Fiorentina; low Paris SG, Coventry, Betis, Bayern Munich
+  factor3: high Paris FC, Brighton, Mainz, Nott'm Forest; low Chelsea, Santander, Sassuolo, Real Madrid

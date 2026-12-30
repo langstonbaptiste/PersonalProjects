@@ -1,0 +1,40 @@
+Matches: 36948 (2006-08-04 to 2026-12-27)
+Goals per shot on target: 0.295
+Test forecasts: 20944. Weight on shots in the blend: 0.5
+
+               avgForecast  avgRealized    rmse  correlation  slope
+forecast                                                           
+leagueAverage        1.381        1.365  0.5476        0.100    NaN
+lastTen              1.368        1.365  0.5202        0.548   0.55
+ewma                 1.387        1.365  0.4232        0.657   0.80
+shots                1.379        1.365  0.4165        0.655   1.14
+blend                1.383        1.365  0.4042        0.676   1.00
+Squared error saved by shots over goals: 0.00568, 90% range -1e-05 to 0.01114
+
+Teams sorted by finishing luck over the last 10 matches:
+               stretches  luckLastTen  luckNextTen  goalsLastTen  goalsNextTen  shotsForecast
+luck                                                                                         
+coldest fifth       4189        -0.47        -0.08          0.93          1.26           1.37
+cold                4189        -0.20        -0.04          1.11          1.26           1.31
+middle              4188        -0.02        -0.00          1.28          1.32           1.32
+hot                 4189         0.16         0.02          1.50          1.38           1.36
+hottest fifth       4189         0.50         0.09          2.02          1.61           1.53
+Correlation of luck in one 10-match stretch with the next: 0.182
+Correlation of shots on target per match, same test: 0.655
+Conversion rate, one season to the next: correlation 0.28 over 1590 pairs
+Best long-run finishers: Barcelona +7.0, Paris SG +5.1, Bayern Munich +4.5, Man City +4.3 points of conversion above their league
+
+2026-27, running hottest:
+        league      team  goals  shots  goalsAboveShots
+       La Liga Barcelona     71    146             23.8
+       Serie A     Lazio     40     78             15.5
+       Serie A     Inter     48    111             13.1
+       Serie A      Roma     41    100              9.6
+Premier League Brentford     29     63              9.1
+Owed goals:
+        league     team  goals  shots  goalsAboveShots
+       Serie A Cagliari     11     60             -7.8
+Premier League   Fulham     15     73             -8.1
+       Serie A   Napoli     22     97             -8.5
+       Serie A  Venezia     11     62             -8.5
+       Serie A    Lecce     15     75             -8.5

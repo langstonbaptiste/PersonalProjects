@@ -1,0 +1,99 @@
+Signings of 5M euros or more: 2852 (2005 to 2022), 43.9B euros
+Median premium over market value: 25%
+After 1 years: median return -9%, still worth the fee 43%, money-weighted -2%
+After 2 years: median return -14%, still worth the fee 42%, money-weighted 1%
+After 3 years: median return -23%, still worth the fee 39%, money-weighted -2%
+One signing, three years: 95% VaR -83%, expected shortfall -90%
+
+             signings  medianReturn  moneyReturn  stillWorthFee  lostHalf
+ageGroup                                                                 
+under 21          425           4.0         39.0           53.0      24.0
+21 to 23          918          -5.0         14.0           49.0      23.0
+24 to 26          915         -21.0         -5.0           37.0      27.0
+27 to 29          472         -50.0        -44.0           18.0      52.0
+30 and over       122         -76.0        -69.0            7.0      80.0
+
+           signings  medianReturn  moneyReturn  stillWorthFee  lostHalf
+feeGroup                                                               
+5 to 10M       1281         -20.0         27.0           43.0      33.0
+10 to 20M       936         -20.0          5.0           40.0      30.0
+20 to 40M       474         -28.0        -13.0           31.0      33.0
+40 to 70M       122         -30.0        -15.0           32.0      27.0
+over 70M         39         -40.0        -35.0           13.0      38.0
+
+                 signings  medianReturn  moneyReturn  stillWorthFee  lostHalf
+premiumGroup                                                                 
+under value           998         -17.0          9.0           42.0      29.0
+0 to 25% over         465         -28.0         -9.0           37.0      33.0
+25 to 75% over        586         -23.0         -3.0           36.0      31.0
+75 to 150% over       378         -30.0        -12.0           36.0      34.0
+over 150%             425         -23.0         -0.0           40.0      37.0
+
+                signings  medianReturn  moneyReturn  stillWorthFee  lostHalf
+league                                                                      
+Bundesliga           374         -11.0         25.0           47.0      30.0
+La Liga              458         -21.0         -8.0           41.0      32.0
+Ligue 1              338         -18.0          7.0           41.0      27.0
+Premier League      1029         -25.0        -11.0           35.0      31.0
+Serie A              653         -29.0          5.0           38.0      36.0
+
+What moves the three-year return (log scale), R2 0.19:
+                  effect  standardError
+base              -0.368          0.018
+each year older   -0.129          0.005
+log premium paid  -0.314          0.028
+log fee           -0.089          0.021
+
+Same budget, split across more signings:
+          median  worst5pct  shortfall  chanceOfLoss
+signings                                            
+1            -23        -84        -91            61
+2            -11        -70        -77            57
+3             -5        -61        -69            54
+5              0        -50        -58            50
+10             5        -37        -44            44
+
+Rule picked on 878 signings to 2013: age 21 or under, premium up to 25%, median return 54% (69 signings)
+Tested on 1974 signings, 2014 to 2022:
+                 signings  medianReturn  moneyReturn  stillWorthFee  worst5pct
+group                                                                         
+fits the rule         165            32           60             58        -79
+everything else      1809           -29           -7             36        -85
+
+Players with no value three years on: 22
+Most value lost:
+    window                club            player  age       fee  valueBefore  valueYear3     change
+2019-07-01         Real Madrid       Eden Hazard   28 115000000    150000000    12000000 -103000000
+2017-07-01 Paris Saint-Germain            Neymar   25 222000000    100000000   128000000  -94000000
+2019-07-01        FC Barcelona Antoine Griezmann   28 120000000    130000000    35000000  -85000000
+2017-07-01        FC Barcelona   Ousmane Dembélé   20 140000000     33000000    56000000  -84000000
+2021-07-01          Chelsea FC     Romelu Lukaku   28 113000000    100000000    30000000  -83000000
+2018-01-01        FC Barcelona Philippe Coutinho   25 135000000     90000000    60000000  -75000000
+2018-07-01         Juventus FC Cristiano Ronaldo   33 117000000    100000000    45000000  -72000000
+2018-07-01          Chelsea FC Kepa Arrizabalaga   23  80000000     20000000    13000000  -67000000
+Most value gained:
+    window                   club                player  age      fee  valueBefore  valueYear3    change
+2020-01-01      Borussia Dortmund        Erling Haaland   19 20000000     45000000   170000000 150000000
+2016-07-01                AS Roma         Mohamed Salah   24 15000000     23000000   150000000 135000000
+2022-07-01        Manchester City        Erling Haaland   21 60000000    150000000   180000000 120000000
+2020-07-01      Borussia Dortmund       Jude Bellingham   17 25000000     11000000   120000000  95000000
+2021-01-01 Brighton & Hove Albion        Moisés Caicedo   19  5000000      5000000    90000000  85000000
+2022-07-01             SSC Napoli Khvicha Kvaratskhelia   21 10000000     15000000    90000000  80000000
+2016-07-01           Liverpool FC            Sadio Mané   24 41200000     20000000   120000000  78800000
+2017-07-01           Liverpool FC         Mohamed Salah   25 42000000     35000000   120000000  78000000
+
+Clubs with 25+ signings, best and worst money-weighted return:
+                     signings      spent       after  moneyReturn
+club                                                             
+LOSC Lille                 27  281530000   507000000         80.0
+Bayer 04 Leverkusen        38  459200000   698000000         52.0
+RB Leipzig                 30  502450000   754900000         50.0
+Borussia Dortmund          46  800650000  1104850000         38.0
+Atalanta BC                35  370870000   499900000         35.0
+                   signings       spent       after  moneyReturn
+club                                                            
+Genoa CFC                36   264650000   196050000        -26.0
+FC Barcelona             64  2005220000  1489500000        -26.0
+Chelsea FC               68  2044070000  1497200000        -27.0
+Manchester United        57  1906200000  1280000000        -33.0
+Sunderland AFC           27   254350000   146300000        -42.0

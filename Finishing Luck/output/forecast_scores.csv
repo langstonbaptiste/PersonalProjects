@@ -1,0 +1,6 @@
+forecast,avgForecast,avgRealized,rmse,correlation,slope
+leagueAverage,1.381,1.365,0.5476,0.1,
+lastTen,1.368,1.365,0.5202,0.548,0.55
+ewma,1.387,1.365,0.4232,0.657,0.8
+shots,1.379,1.365,0.4165,0.655,1.14
+blend,1.383,1.365,0.4042,0.676,1.0

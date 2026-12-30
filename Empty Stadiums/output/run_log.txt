@@ -1,0 +1,38 @@
+Matches: 38453 since 2005-06. Compared: 6794 before, 2234 empty, 9661 after (through 2026-12-27)
+
+        homeWin  awayWin
+period                  
+before     46.0     29.5
+empty      40.2     34.7
+after      43.6     31.1
+
+Home minus away, per match:
+                 before  empty  after  changeWhenEmpty  low90  high90
+stat                                                                 
+Points             0.49   0.16   0.38            -0.26  -0.36   -0.17
+Goals              0.36   0.16   0.29            -0.16  -0.23   -0.09
+Shots on target    0.93   0.55   0.87            -0.35  -0.49   -0.21
+Corners            1.07   0.50   1.02            -0.54  -0.70   -0.37
+Fouls             -0.33   0.20  -0.29             0.51   0.31    0.71
+Yellow cards      -0.26  -0.01  -0.26             0.25   0.18    0.31
+
+Same fixture, empty minus full:
+                 fixtures  change  standardError
+stat                                            
+Points               1866   -0.30           0.06
+Goals                1866   -0.18           0.04
+Shots on target      1866   -0.39           0.08
+Corners              1866   -0.57           0.10
+Fouls                1866    0.47           0.12
+Yellow cards         1866    0.22           0.04
+
+period          beforeHomeWins  emptyHomeWins  afterHomeWins  beforePointsEdge  emptyPointsEdge  afterPointsEdge
+league                                                                                                          
+Bundesliga                45.9           39.9           44.5              0.49             0.17             0.41
+La Liga                   46.6           41.4           45.4              0.56             0.34             0.51
+Ligue 1                   46.3           37.4           43.6              0.56            -0.01             0.34
+Premier League            46.9           39.6           44.0              0.50             0.03             0.37
+Serie A                   44.2           41.7           40.8              0.36             0.24             0.25
+
+Trend with fans: -0.13 points per decade. The trend line gives 0.43 for 2020-21, the actual season was 0.16
+Home edge in 2005-06 to 2009-10: 0.6, last five full seasons: 0.37, 2026-27 so far: 0.39
